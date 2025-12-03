@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List OOP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        #container {
+            border: 1px solid #ccc;
+            padding: 20px;
+            background: #f9f9f9;
+            margin-top: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 8px;
+            margin: 5px 0;
+            background: white;
+            border-left: 3px solid #4CAF50;
+        }
+
+        button {
+            margin: 5px;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Todo List - OOP + DOM</h1>
+
+    <div>
+        <button onclick="addNewItem()">Add Item</button>
+        <button onclick="toggleFirst()">Toggle First Item</button>
+        <button onclick="renderList()">Re-render</button>
+    </div>
+
+    <div id="container"></div>
+
+    
+    <script src="TodoItem.js"></script>
+    <script src="TodoList.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

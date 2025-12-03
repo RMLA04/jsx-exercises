@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dynamic Import Demo</title>
+</head>
+<body>
+  <button id="load">Load Heavy Module & Run</button>
+
+  <script type="module">
+    const button = document.getElementById('load');
+
+    button.addEventListener('click', async () => {
+      try {
+        
+        const module = await import('./heavyModule.js');
+        module.runHeavyTask();
+        button.disabled = true;
+        button.textContent = 'Heavy task executed!';
+      } catch (err) {
+        console.error('Failed to load heavy module:', err);
+      }
+    });
+  </script>
+</body>
+</html>
